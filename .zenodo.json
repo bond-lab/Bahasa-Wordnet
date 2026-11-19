@@ -1,0 +1,59 @@
+{
+  "title": "Wordnet Bahasa",
+  "description": "<p>Wordnet Bahasa is a wordnet for the Malay languages: Indonesian (wnb-id) and Malaysian Malay (wnb-zsm), linked to the Princeton WordNet and the Collaborative Interlingual Index (CILI). It combines the Malaysian and Indonesian wordnets with data checked against the KBBI and Kamus Dewan dictionaries, and the senses added and checked while sense-tagging the Indonesian part of the NTU Multilingual Corpus (NTU-MC).</p><p>Each language is released in WN-LMF, the XML format of the Global WordNet Association, and can be used with the wn Python module. From 1.5 on, a release is the last release and an ordered log of changes, each with its source and reason; the logs are in the repository.</p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Bond, Francis",
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0003-4973-8068"
+    },
+    {
+      "name": "Mohamed Noor, Nurril Hirfana"
+    },
+    {
+      "name": "Sapuan, Suerya"
+    },
+    {
+      "name": "Mohamed Rosman, Muhammad Zulhelmy"
+    },
+    {
+      "name": "Riza, Hammam"
+    },
+    {
+      "name": "Tang, Enya Kong"
+    },
+    {
+      "name": "Manurung, Ruli"
+    },
+    {
+      "name": "Lim, Lian Tze"
+    },
+    {
+      "name": "Moeljadi, David"
+    },
+    {
+      "name": "Choi, Hannah Yun Jung"
+    }
+  ],
+  "license": "mit",
+  "language": "msa",
+  "keywords": [
+    "wordnet",
+    "Indonesian",
+    "Malay",
+    "Bahasa",
+    "lexical database",
+    "lexical semantics",
+    "WN-LMF",
+    "Interlingual Index"
+  ],
+  "notes": "Please cite: Nurril Hirfana Mohamed Noor, Suerya Sapuan and Francis Bond (2011). Creating the open Wordnet Bahasa. In Proceedings of the 25th Pacific Asia Conference on Language, Information and Computation (PACLIC 25), pp 255-264. Singapore.",
+  "related_identifiers": [
+    {
+      "identifier": "https://bond-lab.github.io/Bahasa-Wordnet/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
