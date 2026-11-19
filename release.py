@@ -41,9 +41,9 @@ from ntumc.wordnet import changes, lmf, shared, validate  # noqa: E402
 from ntumc.wordnet.model import Lexicon  # noqa: E402
 
 BASE_VERSION = "1.5"
-SHARED_VERSION = "0.1"
+SHARED_VERSION = "0.2"
 SHARED = ROOT.parent / "omw-ntumc" / "build" / f"omw-ntumc-{SHARED_VERSION}.xml"
-SHARED_SHA256 = "6ee5f6a254907d4fbdaa0e4238dddf0c3012ee92ef27fdd7d79815c46ff7c3f0"
+SHARED_SHA256 = "2d53caf73bb02498169f484cedd7c216cee32e0ed9e5ba5764df647a31997666"
 RELEASES = "https://github.com/bond-lab/Bahasa-Wordnet/releases/download"
 
 log = logging.getLogger("release")
