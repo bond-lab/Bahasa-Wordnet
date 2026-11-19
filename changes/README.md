@@ -97,6 +97,19 @@ beginning 77) are not linked here: they belong to omw-pronoun.
 The pronoun synsets carry omw-pronoun's identifiers instead
 (`dc:identifier="pronoun:1;Sg"`), from its table of NTU-MC synsets.
 
+## Relations omw-ntumc 0.2 changed (2026-11-19)
+
+omw-ntumc 0.2 changed relations of the shared concepts after Francis
+Bond's reviews: kinds that had been entered as instances, and part,
+member, topic and usage links that ran the wrong way.  It lists each in
+its `data/relations-changed.tsv`.  The wordnets still had the old
+relation, or its inverse on the other synset, so with 0.2 they would
+say both.  `remove_relation` records take the old ones out (20 in
+Indonesian, 12 in Malay) and `add_relation` records put the inverse of
+the new relation on the other synset (8 and 5) (NTU-MC
+`scripts/2026-11/sync_shared_relations.py`); the new relation itself
+comes from omw-ntumc.
+
 ## Validation
 
 `release.py` runs the validation of the `wn` module on the files it
