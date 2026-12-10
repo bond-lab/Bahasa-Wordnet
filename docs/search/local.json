@@ -1,0 +1,37 @@
+{
+  "title": "Wordnet Bahasa",
+  "name": "Wordnet Bahasa",
+  "tagline": "Malay and Indonesian",
+  "icon": "🌴",
+
+  "searchLanguage": ["zsm", "id", "en"],
+  "displayLanguage": "en",
+
+  "repository": "https://github.com/bond-lab/Bahasa-Wordnet",
+
+  "databases": {
+    "main": {
+      "filename": "wnb-cygnet.db.gz",
+      "url": "https://github.com/bond-lab/Bahasa-Wordnet/releases/download/v1.5/wnb-cygnet.db.gz",
+      "description": "Wordnet Bahasa (Malay and Indonesian) with the Open English Wordnet: synsets, senses, forms, definitions and examples."
+    },
+    "provenance": {
+      "filename": "wnb-provenance.db.gz",
+      "url": "https://github.com/bond-lab/Bahasa-Wordnet/releases/download/v1.5/wnb-provenance.db.gz",
+      "description": "Provenance records tracing every data point back to its source and original identifier."
+    }
+  },
+
+  "logo": null,
+
+  "about": {
+    "intro": "<p>Wordnet Bahasa is a wordnet of Malay and Indonesian, linked to the Collaborative Interlingual Index and shown here with the Open English Wordnet.</p><p>See the <a href='../' style='text-decoration:underline'>project pages</a> for news, downloads and references; source and data are on <a href='https://github.com/bond-lab/Bahasa-Wordnet' style='text-decoration:underline'>GitHub</a>.</p>",
+    "citation": "If you use Wordnet Bahasa, please cite Mohamed Noor, Sapuan and Bond (2011).  For the interface, please cite Maudslay and Bond (2026).",
+    "languageData": "Malay and Indonesian are from Wordnet Bahasa; English is from the Open English Wordnet."
+  },
+
+  "publications": [
+    "Nurril Hirfana Mohamed Noor, Suerya Sapuan and Francis Bond (2011) Creating the open Wordnet Bahasa. In <em>Proceedings of the 25th Pacific Asia Conference on Language, Information and Computation (PACLIC 25)</em>, pp 255–264. Singapore.",
+    "Francis Bond, Lian Tze Lim, Enya Kong Tang and Hammam Riza (2014) <a href='http://repository.tufs.ac.jp/handle/10108/79286'>The combined Wordnet Bahasa</a>. <em>NUSA: Linguistic studies of languages in and around Indonesia</em> 57: 83–100."
+  ]
+}

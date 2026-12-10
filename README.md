@@ -92,6 +92,33 @@ definition from `data/ili-map-pwn30.tab` (from CILI).
 * 1.0 (2012-12): merged with the Malaysian and Indonesian Wordnets
 * 0.90 (2011-10): initial public release
 
+## Search site
+
+<https://bond-lab.github.io/Bahasa-Wordnet/search/> is the
+[Cygnet](https://github.com/omwn/cygnet) web interface over Wordnet
+Bahasa (Malay and Indonesian) and the Open English Wordnet
+(`etc/wordnets.toml`, `etc/local.json`).  To rebuild it, with a checkout
+of Cygnet beside this one (`../cygnet`):
+
+```bash
+# after a release: point etc/wordnets.toml at the new archives, and the
+# database urls in etc/local.json at the new release
+bash scripts/cygnet.sh                   # -> docs/search/, build/release/
+bash ../cygnet/run.sh docs/search        # look at it
+gh release upload vVERSION build/release/search-data.tar \
+    build/release/search-summaries.tar.gz \
+    build/release/wnb-cygnet.db.gz build/release/wnb-provenance.db.gz --clobber
+gh workflow run pages.yml                # redeploy with the new data
+```
+
+Only the page (`index.html`, `relations.json`, `local.json`,
+`cygnet-commit.txt`) is committed; `data/` and `summaries/` are release
+assets, which `.github/workflows/pages.yml` unpacks into `docs/search/`
+and compiles the page when it deploys `docs/` (GitHub Pages must be set
+to deploy from GitHub Actions).  The page and the data must come from
+the same Cygnet checkout: commit the page and upload the data together.
+The language codes in `etc/local.json` are the lexicons', `zsm` and `id`.
+
 ## License
 
 MIT: see [LICENSE](LICENSE).
